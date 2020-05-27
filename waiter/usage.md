@@ -1,4 +1,4 @@
-waiter
+Usage of Waiter
 ==============================
 
 ## 使用1: 把 non-blocking 方法变为 blocking 方法
