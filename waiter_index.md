@@ -1,4 +1,4 @@
 waiter
 ==============================
 
-## [Usage](./usage)
+## [Usage](./waiter_usage)
