@@ -3,6 +3,8 @@ Usage of Waiter
 
 ## 使用1: 把 non-blocking 方法变为 blocking 方法
 
+* o 是一个 waitable
+
 ```go
 func (o *object) blockingRead(...) error {
     err := o.nonblockingRead(...)
