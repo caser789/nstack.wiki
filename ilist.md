@@ -3,7 +3,7 @@ ilist
 
 ## 1. `Linker` 接口
 
-### 方法
+#### 方法
 
 1. `Next() Linker`  方法返回下一个元素
 2. `Prev() Linker`  方法返回前一个元素
@@ -14,7 +14,7 @@ ilist
 
 一个双向链表
 
-### 使用
+#### 使用
 
 ```go
 for e := list.Front(); e != nil; e = e.Next() {
@@ -22,9 +22,9 @@ for e := list.Front(); e != nil; e = e.Next() {
 }
 ```
 
-### 方法
+#### 方法
 
-#### action 方法
+##### action 方法
 
 1. `Reset()` 重置链表
 2. `PushFront(Linker)` 插入到头
@@ -34,11 +34,11 @@ for e := list.Front(); e != nil; e = e.Next() {
 6. `InsertBefore(Linker, Linker)` 插入到节点前
 7. `Remove(Linker)` 删除节点
 
-#### 属性方法
+##### 属性方法
 
 8. `Empty() bool` 是否为空
 
-#### Getter Setter
+##### Getter Setter
 
 9. `Front() Linker` 返回头节点
 10. `Back() Linker` 返回尾节点
